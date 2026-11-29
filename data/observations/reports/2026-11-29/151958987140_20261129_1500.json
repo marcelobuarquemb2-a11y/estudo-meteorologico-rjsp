@@ -1,0 +1,202 @@
+{
+  "acquired_at_brt": "2026-11-29T15:19:58.987140-03:00",
+  "target_local": "2026-11-29T15:00:00-03:00",
+  "scheduled_cron": "40,50 17 * * *",
+  "nominal_refresh_attempt": true,
+  "acquisition_phase": "nominal_refresh",
+  "target_measurement_delayed_by_minutes": 20.0,
+  "target_utc": "2026-11-29T18:00:00+00:00",
+  "real_observations_only": true,
+  "series_start": "2026-11-07T15:00:00-03:00",
+  "stations": {
+    "inmet_a619_paraty": {
+      "station_name": "Paraty",
+      "source": "INMET WIS2 SYNOP",
+      "source_metadata": {
+        "provider": "inmet_wis2",
+        "station_code": "A619",
+        "wigos": "0-76-0-3303807000000141"
+      },
+      "lat": -23.2236111,
+      "lon": -44.72694443,
+      "status": "observation_unavailable",
+      "observed_at_local": null,
+      "observation_offset_minutes": null,
+      "observed": null,
+      "direction_octant": null,
+      "requests": [
+        {
+          "url": "https://wis2bra.inmet.gov.br/oapi/collections/urn:wmo:md:br-inmet:synop/items?f=json&bbox=-44.80,-23.30,-42.90,-22.86&datetime=2026-11-29T17:30:00Z/2026-11-29T18:19:58Z&limit=5000",
+          "http_status": 200,
+          "raw_path": "data/observations/raw/2026-11-29/151958987140_20261129_1500/inmet-wis2.json",
+          "source_response_sha256": "d812007344ffe6cd6a1224972bb9bbac14a39f064617a271f87a5a03e6cd8d48",
+          "archived_records_sha256": "40731612d393519f9ce8894e0a22139bce972cb36b00166016106230d200d110",
+          "features": 0
+        }
+      ],
+      "intervals_utc": {},
+      "missing_five_minute_slots": null,
+      "errors": []
+    },
+    "inmet_a628_angra": {
+      "station_name": "Angra dos Reis",
+      "source": "INMET WIS2 SYNOP",
+      "source_metadata": {
+        "provider": "inmet_wis2",
+        "station_code": "A628",
+        "wigos": "0-76-0-3300100000000555"
+      },
+      "lat": -22.97555554,
+      "lon": -44.30333333,
+      "status": "observation_unavailable",
+      "observed_at_local": null,
+      "observation_offset_minutes": null,
+      "observed": null,
+      "direction_octant": null,
+      "requests": [
+        {
+          "url": "https://wis2bra.inmet.gov.br/oapi/collections/urn:wmo:md:br-inmet:synop/items?f=json&bbox=-44.80,-23.30,-42.90,-22.86&datetime=2026-11-29T17:30:00Z/2026-11-29T18:19:58Z&limit=5000",
+          "http_status": 200,
+          "raw_path": "data/observations/raw/2026-11-29/151958987140_20261129_1500/inmet-wis2.json",
+          "source_response_sha256": "d812007344ffe6cd6a1224972bb9bbac14a39f064617a271f87a5a03e6cd8d48",
+          "archived_records_sha256": "40731612d393519f9ce8894e0a22139bce972cb36b00166016106230d200d110",
+          "features": 0
+        }
+      ],
+      "intervals_utc": {},
+      "missing_five_minute_slots": null,
+      "errors": []
+    },
+    "inmet_a602_marambaia": {
+      "station_name": "Marambaia",
+      "source": "INMET WIS2 SYNOP",
+      "source_metadata": {
+        "provider": "inmet_wis2",
+        "station_code": "A602",
+        "wigos": "0-76-0-3304557000000024"
+      },
+      "lat": -23.05027777,
+      "lon": -43.59555555,
+      "status": "observation_unavailable",
+      "observed_at_local": null,
+      "observation_offset_minutes": null,
+      "observed": null,
+      "direction_octant": null,
+      "requests": [
+        {
+          "url": "https://wis2bra.inmet.gov.br/oapi/collections/urn:wmo:md:br-inmet:synop/items?f=json&bbox=-44.80,-23.30,-42.90,-22.86&datetime=2026-11-29T17:30:00Z/2026-11-29T18:19:58Z&limit=5000",
+          "http_status": 200,
+          "raw_path": "data/observations/raw/2026-11-29/151958987140_20261129_1500/inmet-wis2.json",
+          "source_response_sha256": "d812007344ffe6cd6a1224972bb9bbac14a39f064617a271f87a5a03e6cd8d48",
+          "archived_records_sha256": "40731612d393519f9ce8894e0a22139bce972cb36b00166016106230d200d110",
+          "features": 0
+        }
+      ],
+      "intervals_utc": {},
+      "missing_five_minute_slots": null,
+      "errors": []
+    },
+    "inmet_a652_copacabana": {
+      "station_name": "Forte de Copacabana",
+      "source": "INMET WIS2 SYNOP",
+      "source_metadata": {
+        "provider": "inmet_wis2",
+        "station_code": "A652",
+        "wigos": "0-76-0-3304557000000187"
+      },
+      "lat": -22.98833333,
+      "lon": -43.19055555,
+      "status": "observation_unavailable",
+      "observed_at_local": null,
+      "observation_offset_minutes": null,
+      "observed": null,
+      "direction_octant": null,
+      "requests": [
+        {
+          "url": "https://wis2bra.inmet.gov.br/oapi/collections/urn:wmo:md:br-inmet:synop/items?f=json&bbox=-44.80,-23.30,-42.90,-22.86&datetime=2026-11-29T17:30:00Z/2026-11-29T18:19:58Z&limit=5000",
+          "http_status": 200,
+          "raw_path": "data/observations/raw/2026-11-29/151958987140_20261129_1500/inmet-wis2.json",
+          "source_response_sha256": "d812007344ffe6cd6a1224972bb9bbac14a39f064617a271f87a5a03e6cd8d48",
+          "archived_records_sha256": "40731612d393519f9ce8894e0a22139bce972cb36b00166016106230d200d110",
+          "features": 0
+        }
+      ],
+      "intervals_utc": {},
+      "missing_five_minute_slots": null,
+      "errors": []
+    },
+    "ilha_rasa": {
+      "station_name": "Ilha Rasa",
+      "source": "PortosRio SMA",
+      "source_metadata": {
+        "provider": "portosrio_sma",
+        "station_id": 6,
+        "instrument": "GMX551"
+      },
+      "lat": -23.0634,
+      "lon": -43.146167,
+      "status": "observation_available",
+      "observed_at_local": "2026-11-29T15:00:00-03:00",
+      "observation_offset_minutes": 0.0,
+      "observed": {
+        "direction_deg": 100,
+        "mean_kt": 4.39,
+        "precip_mm": 0.0,
+        "gust_kt": 11.53
+      },
+      "direction_octant": "E",
+      "requests": [
+        {
+          "url": "https://sma.portosrio.gov.br/api/ma/estacao/sismowater?id=6&date_start=2026-11-29+13:30&date_end=2026-11-29+15:20",
+          "http_status": 200,
+          "raw_path": "data/observations/raw/2026-11-29/151958987140_20261129_1500/portosrio-ilha_rasa-2026-11-29.json",
+          "source_response_sha256": "56e7bf58e7c3e4d3cdc6c5edf96c638b06828e5aec99b175772faaeca8ca6d51",
+          "archived_records_sha256": "0585302ec840423e95ffbf5e1631d56698a30527781bdc2b40f7ca89f719608f"
+        }
+      ],
+      "intervals_utc": null,
+      "missing_five_minute_slots": {
+        "precip_mm": [],
+        "gust_kt": []
+      },
+      "errors": []
+    },
+    "ilha_fiscal": {
+      "station_name": "Ilha Fiscal",
+      "source": "PortosRio SMA",
+      "source_metadata": {
+        "provider": "portosrio_sma",
+        "station_id": 7,
+        "instrument": "GMX600"
+      },
+      "lat": -22.896683,
+      "lon": -43.165933,
+      "status": "observation_available",
+      "observed_at_local": "2026-11-29T15:00:00-03:00",
+      "observation_offset_minutes": 0.0,
+      "observed": {
+        "direction_deg": 168,
+        "mean_kt": 14.83,
+        "precip_mm": 0.0,
+        "gust_kt": 18.74
+      },
+      "direction_octant": "S",
+      "requests": [
+        {
+          "url": "https://sma.portosrio.gov.br/api/ma/estacao/sismowater?id=7&date_start=2026-11-29+13:30&date_end=2026-11-29+15:20",
+          "http_status": 200,
+          "raw_path": "data/observations/raw/2026-11-29/151958987140_20261129_1500/portosrio-ilha_fiscal-2026-11-29.json",
+          "source_response_sha256": "d4ccd44c33f44919e96e693c7d13d7eed383b0dfab7f2bae1a9535445d2d55c1",
+          "archived_records_sha256": "b6b20e7cceeb8637d08741b85ce83da75553135d496800c964d033562796e232"
+        }
+      ],
+      "intervals_utc": null,
+      "missing_five_minute_slots": {
+        "precip_mm": [],
+        "gust_kt": []
+      },
+      "errors": []
+    }
+  },
+  "errors": []
+}
