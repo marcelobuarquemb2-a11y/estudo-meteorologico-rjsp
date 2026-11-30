@@ -298,7 +298,17 @@ def main():
                     "raw":raw,"model_run":raw.get("metadata",{}).get("modelrun_utc"),
                     "mlm_provenance":"not verified","target_times":targets}
             except Exception as e:
-                item["errors"].append("Meteoblue "+package+" "+type(e).__name__)
+                if isinstance(e, urllib.error.HTTPError):
+                    # Never log URLs or response bodies: they may echo the API key.
+                    reason = {400: "bad request", 401: "unauthorized", 403: "forbidden",
+                              404: "not found", 408: "request timeout", 429: "rate limited",
+                              500: "server error", 502: "bad gateway", 503: "unavailable",
+                              504: "gateway timeout"}.get(e.code, "HTTP request failed")
+                    message = f"Meteoblue {package} HTTP {e.code} ({reason})"
+                    item["errors"].append(message)
+                    print(f"{st['id']}: {message}", flush=True)
+                else:
+                    item["errors"].append("Meteoblue "+package+" "+type(e).__name__)
             checkpoint()
 
     # ICON, GFS and ECMWF are collected exclusively by collect_previous_day.py.
