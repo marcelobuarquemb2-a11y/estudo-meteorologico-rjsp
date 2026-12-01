@@ -43,6 +43,13 @@ def run_window(issue, *, clock, sleep, refresh, completed, acquire, publish):
             return "already_archived"
         if clock() > closing:
             return "missed_window"
+        cooldown = collect.meteoblue_cooldown_until(clock())
+        if cooldown > clock():
+            if cooldown >= closing:
+                return "rate_limited_window"
+            while clock() < cooldown:
+                sleep(min(30, (cooldown - clock()).total_seconds()))
+            continue
         acquire()
         # This must succeed even for partial acquisitions before retrying.
         publish()
