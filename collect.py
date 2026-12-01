@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Auditable forecast snapshots; missing observations are never zero."""
 import datetime as dt
+from email.utils import parsedate_to_datetime
 import json
 import os
 import time
@@ -30,6 +31,39 @@ def save_json_atomic(path, report):
     temporary = path.with_suffix(path.suffix + ".tmp")
     temporary.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(path)
+
+
+def meteoblue_cooldown_until(now):
+    # Immutable records avoid conflicts between concurrently publishing runners.
+    latest = now
+    for day in (now.date(), now.date() - dt.timedelta(days=1)):
+        for path in (ROOT / "data/meteoblue_rate_limits" / str(day)).glob("*.json"):
+            try:
+                until = dt.datetime.fromisoformat(json.loads(path.read_text())["retry_at"])
+                latest = max(latest, until)
+            except (OSError, ValueError, KeyError, TypeError):
+                continue
+    return latest
+
+
+def record_meteoblue_rate_limit(error, now):
+    # A missing or invalid Retry-After gets a conservative 30-minute cooldown.
+    until = now + dt.timedelta(minutes=30)
+    header = error.headers.get("Retry-After") if error.headers else None
+    if header:
+        try:
+            until = max(until, now + dt.timedelta(seconds=int(header)))
+        except (ValueError, OverflowError):
+            try:
+                until = max(until, parsedate_to_datetime(header))
+            except (ValueError, TypeError, OverflowError):
+                pass
+    path = ROOT / "data/meteoblue_rate_limits" / str(now.date()) / (
+        now.strftime("%H%M%S%f") + "_" + os.environ.get("GITHUB_RUN_ID", "local") + ".json")
+    save_json_atomic(path, {"status": 429, "observed_at": now.isoformat(),
+                            "retry_at": until.isoformat()})
+    print("Meteoblue cooldown until", until.isoformat(), flush=True)
+    return until
 
 
 def meteoblue_collection_complete(report, nominal_issue, targets):
@@ -158,7 +192,7 @@ def fetch(url,params):
             with urllib.request.urlopen(request, timeout=45) as response:
                 return json.load(response)
         except urllib.error.HTTPError as exc:
-            if attempt or exc.code not in (408, 429, 500, 502, 503, 504):
+            if attempt or exc.code not in (408, 500, 502, 503, 504):
                 raise
         except (urllib.error.URLError, TimeoutError):
             if attempt:
@@ -236,6 +270,10 @@ def main():
         print("Deployment verified; forecast queries wait for a scheduled acquisition")
         return
 
+    if official and meteoblue_cooldown_until(now) > now:
+        audit("meteoblue_rate_limit_cooldown")
+        raise SystemExit("Meteoblue cooldown active; no provider requests made")
+
     result = {
         "consulted_at": now.isoformat(),
         "official_series_start_local": SERIES_START.isoformat(),
@@ -276,7 +314,10 @@ def main():
 
     # Only time-sensitive Meteoblue forecasts are acquired in this workflow.
     # Each source response is preserved before the next external request begins.
+    rate_limited = False
     for st in STATIONS:
+        if rate_limited:
+            break
         item=result["station_results"][st["id"]]
         if item.get("status") or st["lat"] is None or st["lon"] is None:
             continue
@@ -307,9 +348,14 @@ def main():
                     message = f"Meteoblue {package} HTTP {e.code} ({reason})"
                     item["errors"].append(message)
                     print(f"{st['id']}: {message}", flush=True)
+                    if e.code == 429:
+                        record_meteoblue_rate_limit(e, dt.datetime.now(TZ))
+                        rate_limited = True
                 else:
                     item["errors"].append("Meteoblue "+package+" "+type(e).__name__)
             checkpoint()
+            if rate_limited:
+                break
 
     # ICON, GFS and ECMWF are collected exclusively by collect_previous_day.py.
     # Both scheduled and early real-time workers query Meteoblue only.
