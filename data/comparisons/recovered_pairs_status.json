@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:00:29.906665-03:00",
+  "generated_at": "2026-12-17T22:32:55.119728-03:00",
   "purpose": "recovery-aware available pairs with original vs inferred vintages kept separate",
   "baseline_status_unchanged": "data/comparisons/status.json",
   "rounds_original_publication_verified_for_missing_slots": false,
@@ -400261,9 +400261,9 @@
       "source_archive": "data/recovered_forecasts/2026-12-14/1800.json",
       "counts": {
         "expected_pairs": 216,
-        "available_pairs": 32,
+        "available_pairs": 48,
         "eligible_pairs": 0,
-        "pair_source_recovered_inferred": 32,
+        "pair_source_recovered_inferred": 48,
         "forecast_source_recovered_inferred": 216
       },
       "pairs": [
@@ -403154,13 +403154,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 38,
-          "actual": null,
-          "pair_available": false,
+          "actual": 328,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403169,13 +403169,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 3.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.6,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403184,13 +403184,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 6.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 6.1,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403199,13 +403199,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 1.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.0,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403214,13 +403214,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": null,
-          "actual": null,
+          "actual": 328,
           "pair_available": false,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403229,13 +403229,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": null,
-          "actual": null,
+          "actual": 3.6,
           "pair_available": false,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403244,13 +403244,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": null,
-          "actual": null,
+          "actual": 6.1,
           "pair_available": false,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403259,13 +403259,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": null,
-          "actual": null,
+          "actual": 0.0,
           "pair_available": false,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403274,13 +403274,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 270,
-          "actual": null,
-          "pair_available": false,
+          "actual": 328,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403289,13 +403289,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 3.8,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.6,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403304,13 +403304,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 12.1,
-          "actual": null,
-          "pair_available": false,
+          "actual": 6.1,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -403319,13 +403319,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 1.3,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.0,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403334,13 +403334,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 38,
-          "actual": null,
-          "pair_available": false,
+          "actual": 335,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403349,13 +403349,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 3.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.87,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403364,13 +403364,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 3.1,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.07,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403379,13 +403379,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 1.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.24,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403394,13 +403394,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": null,
-          "actual": null,
+          "actual": 335,
           "pair_available": false,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403409,13 +403409,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": null,
-          "actual": null,
+          "actual": 0.87,
           "pair_available": false,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403424,13 +403424,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": null,
-          "actual": null,
+          "actual": 3.07,
           "pair_available": false,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403439,13 +403439,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": null,
-          "actual": null,
+          "actual": 0.24,
           "pair_available": false,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403454,13 +403454,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 292,
-          "actual": null,
-          "pair_available": false,
+          "actual": 335,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403469,13 +403469,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 3.4,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.87,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403484,13 +403484,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 10.5,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.07,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -403499,13 +403499,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 1.6,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.24,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-14T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-14/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         }
       ]
     },
@@ -410037,9 +410037,9 @@
       "source_archive": "data/recovered_forecasts/2026-12-15/1800.json",
       "counts": {
         "expected_pairs": 144,
-        "available_pairs": 24,
+        "available_pairs": 48,
         "eligible_pairs": 0,
-        "pair_source_recovered_inferred": 24,
+        "pair_source_recovered_inferred": 48,
         "forecast_source_recovered_inferred": 144
       },
       "pairs": [
@@ -411850,13 +411850,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 142,
-          "actual": null,
-          "pair_available": false,
+          "actual": 328,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -411865,13 +411865,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 4.4,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.6,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -411880,13 +411880,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 11.5,
-          "actual": null,
-          "pair_available": false,
+          "actual": 6.1,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -411895,13 +411895,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 2.1,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.0,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -411910,13 +411910,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 121,
-          "actual": null,
-          "pair_available": false,
+          "actual": 328,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -411925,13 +411925,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 2.3,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.6,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -411940,13 +411940,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 5.8,
-          "actual": null,
-          "pair_available": false,
+          "actual": 6.1,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -411955,13 +411955,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 0.1,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.0,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -411970,13 +411970,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 149,
-          "actual": null,
-          "pair_available": false,
+          "actual": 328,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -411985,13 +411985,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 10.9,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.6,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -412000,13 +412000,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 16.9,
-          "actual": null,
-          "pair_available": false,
+          "actual": 6.1,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -412015,13 +412015,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 3.3,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.0,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412030,13 +412030,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 142,
-          "actual": null,
-          "pair_available": false,
+          "actual": 335,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412045,13 +412045,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 4.4,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.87,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412060,13 +412060,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 10.3,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.07,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412075,13 +412075,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 2.1,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.24,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412090,13 +412090,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 110,
-          "actual": null,
-          "pair_available": false,
+          "actual": 335,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412105,13 +412105,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 2.9,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.87,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412120,13 +412120,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 7.8,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.07,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412135,13 +412135,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 0.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.24,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412150,13 +412150,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 153,
-          "actual": null,
-          "pair_available": false,
+          "actual": 335,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412165,13 +412165,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 5.6,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.87,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412180,13 +412180,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 16.3,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.07,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -412195,13 +412195,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 0.8,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.24,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-15T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-15/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         }
       ]
     },
@@ -415493,9 +415493,9 @@
       "source_archive": "data/recovered_forecasts/2026-12-16/1800.json",
       "counts": {
         "expected_pairs": 72,
-        "available_pairs": 0,
+        "available_pairs": 24,
         "eligible_pairs": 0,
-        "pair_source_recovered_inferred": 0,
+        "pair_source_recovered_inferred": 24,
         "forecast_source_recovered_inferred": 72
       },
       "pairs": [
@@ -416226,13 +416226,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 135,
-          "actual": null,
-          "pair_available": false,
+          "actual": 328,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416241,13 +416241,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 2.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.6,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416256,13 +416256,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 6.8,
-          "actual": null,
-          "pair_available": false,
+          "actual": 6.1,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416271,13 +416271,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 0.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.0,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416286,13 +416286,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 118,
-          "actual": null,
-          "pair_available": false,
+          "actual": 328,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416301,13 +416301,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 2.9,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.6,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416316,13 +416316,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 9.1,
-          "actual": null,
-          "pair_available": false,
+          "actual": 6.1,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416331,13 +416331,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 0.0,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.0,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416346,13 +416346,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 133,
-          "actual": null,
-          "pair_available": false,
+          "actual": 328,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416361,13 +416361,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 8.0,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.6,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416376,13 +416376,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 14.0,
-          "actual": null,
-          "pair_available": false,
+          "actual": 6.1,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_rasa",
@@ -416391,13 +416391,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 0.5,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.0,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416406,13 +416406,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 135,
-          "actual": null,
-          "pair_available": false,
+          "actual": 335,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416421,13 +416421,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 2.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.87,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416436,13 +416436,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 2.9,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.07,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416451,13 +416451,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 0.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.24,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416466,13 +416466,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 115,
-          "actual": null,
-          "pair_available": false,
+          "actual": 335,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416481,13 +416481,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 3.2,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.87,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416496,13 +416496,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 9.9,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.07,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416511,13 +416511,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 0.0,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.24,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416526,13 +416526,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "direction_deg",
           "forecast": 146,
-          "actual": null,
-          "pair_available": false,
+          "actual": 335,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416541,13 +416541,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "mean_kt",
           "forecast": 4.9,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.87,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416556,13 +416556,13 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "gust_kt",
           "forecast": 15.0,
-          "actual": null,
-          "pair_available": false,
+          "actual": 3.07,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         },
         {
           "station_id": "ilha_fiscal",
@@ -416571,22 +416571,22 @@
           "target_local": "2026-12-17T18:00:00-03:00",
           "variable": "precip_mm",
           "forecast": 2.9,
-          "actual": null,
-          "pair_available": false,
+          "actual": 0.24,
+          "pair_available": true,
           "eligible_as_verified_pair": false,
           "forecast_vintage_class": "recovered_inferred",
           "model_run_utc": "2026-12-16T12:00",
           "forecast_source": "data/recovered_forecasts/2026-12-16/1800.json",
-          "observation_source": null
+          "observation_source": "data/observations/reports/2026-12-17/223127513346_20261217_1800.json"
         }
       ]
     }
   ],
   "summary": {
     "expected_pairs": 27648,
-    "available_pairs": 15499,
+    "available_pairs": 15563,
     "eligible_pairs": 4743,
-    "pair_source_recovered_inferred": 10756,
+    "pair_source_recovered_inferred": 10820,
     "forecast_source_recovered_inferred": 21852,
     "pair_source_recovered_snapshot_matched": 72,
     "forecast_source_recovered_snapshot_matched": 72,
