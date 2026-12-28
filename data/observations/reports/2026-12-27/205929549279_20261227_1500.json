@@ -1,0 +1,173 @@
+{
+  "acquired_at_brt": "2026-12-27T20:59:29.549279-03:00",
+  "target_local": "2026-12-27T15:00:00-03:00",
+  "scheduled_cron": "20 20 * * *",
+  "nominal_refresh_attempt": true,
+  "acquisition_phase": "delayed_recovery",
+  "target_measurement_delayed_by_minutes": 359.5,
+  "target_utc": "2026-12-27T18:00:00+00:00",
+  "real_observations_only": true,
+  "series_start": "2026-11-07T15:00:00-03:00",
+  "stations": {
+    "inmet_a619_paraty": {
+      "station_name": "Paraty",
+      "source": "inmet_wis2",
+      "source_metadata": {
+        "provider": "inmet_wis2",
+        "station_code": "A619",
+        "wigos": "0-76-0-3303807000000141"
+      },
+      "lat": -23.2236111,
+      "lon": -44.72694443,
+      "status": "observation_unavailable",
+      "observed_at_local": null,
+      "observation_offset_minutes": null,
+      "observed": null,
+      "direction_octant": null,
+      "requests": [],
+      "intervals_utc": null,
+      "missing_five_minute_slots": null,
+      "errors": []
+    },
+    "inmet_a628_angra": {
+      "station_name": "Angra dos Reis",
+      "source": "inmet_wis2",
+      "source_metadata": {
+        "provider": "inmet_wis2",
+        "station_code": "A628",
+        "wigos": "0-76-0-3300100000000555"
+      },
+      "lat": -22.97555554,
+      "lon": -44.30333333,
+      "status": "observation_unavailable",
+      "observed_at_local": null,
+      "observation_offset_minutes": null,
+      "observed": null,
+      "direction_octant": null,
+      "requests": [],
+      "intervals_utc": null,
+      "missing_five_minute_slots": null,
+      "errors": []
+    },
+    "inmet_a602_marambaia": {
+      "station_name": "Marambaia",
+      "source": "inmet_wis2",
+      "source_metadata": {
+        "provider": "inmet_wis2",
+        "station_code": "A602",
+        "wigos": "0-76-0-3304557000000024"
+      },
+      "lat": -23.05027777,
+      "lon": -43.59555555,
+      "status": "observation_unavailable",
+      "observed_at_local": null,
+      "observation_offset_minutes": null,
+      "observed": null,
+      "direction_octant": null,
+      "requests": [],
+      "intervals_utc": null,
+      "missing_five_minute_slots": null,
+      "errors": []
+    },
+    "inmet_a652_copacabana": {
+      "station_name": "Forte de Copacabana",
+      "source": "inmet_wis2",
+      "source_metadata": {
+        "provider": "inmet_wis2",
+        "station_code": "A652",
+        "wigos": "0-76-0-3304557000000187"
+      },
+      "lat": -22.98833333,
+      "lon": -43.19055555,
+      "status": "observation_unavailable",
+      "observed_at_local": null,
+      "observation_offset_minutes": null,
+      "observed": null,
+      "direction_octant": null,
+      "requests": [],
+      "intervals_utc": null,
+      "missing_five_minute_slots": null,
+      "errors": []
+    },
+    "ilha_rasa": {
+      "station_name": "Ilha Rasa",
+      "source": "PortosRio SMA",
+      "source_metadata": {
+        "provider": "portosrio_sma",
+        "station_id": 6,
+        "instrument": "GMX551"
+      },
+      "lat": -23.0634,
+      "lon": -43.146167,
+      "status": "observation_available",
+      "observed_at_local": "2026-12-27T15:00:00-03:00",
+      "observation_offset_minutes": 0.0,
+      "observed": {
+        "direction_deg": 231,
+        "mean_kt": 9.49,
+        "precip_mm": 0.0,
+        "gust_kt": 18.45
+      },
+      "direction_octant": "SW",
+      "requests": [
+        {
+          "url": "https://sma.portosrio.gov.br/api/ma/estacao/sismowater?id=6&date_start=2026-12-27+13:30&date_end=2026-12-27+15:31",
+          "http_status": 200,
+          "raw_path": "data/observations/raw/2026-12-27/195259629786_20261227_1500/portosrio-ilha_rasa-2026-12-27.json",
+          "source_response_sha256": "35efd150307d5857cf7fc6cdca7b646aa153c84723fcbfba66b07c6802bc1878",
+          "archived_records_sha256": "31463658b6da24843e15f4dea3af583b0f3551510a2754bfcc34864fcae30d30"
+        }
+      ],
+      "intervals_utc": null,
+      "missing_five_minute_slots": {
+        "precip_mm": [],
+        "gust_kt": []
+      },
+      "errors": [],
+      "reused_from": "data/observations/reports/2026-12-27/195259629786_20261227_1500.json"
+    },
+    "ilha_fiscal": {
+      "station_name": "Ilha Fiscal",
+      "source": "PortosRio SMA",
+      "source_metadata": {
+        "provider": "portosrio_sma",
+        "station_id": 7,
+        "instrument": "GMX600"
+      },
+      "lat": -22.896683,
+      "lon": -43.165933,
+      "status": "observation_available",
+      "observed_at_local": "2026-12-27T15:00:00-03:00",
+      "observation_offset_minutes": 0.0,
+      "observed": {
+        "direction_deg": 190,
+        "mean_kt": 15.51,
+        "precip_mm": 0.0,
+        "gust_kt": 26.16
+      },
+      "direction_octant": "S",
+      "requests": [
+        {
+          "url": "https://sma.portosrio.gov.br/api/ma/estacao/sismowater?id=7&date_start=2026-12-27+13:30&date_end=2026-12-27+15:31",
+          "http_status": 200,
+          "raw_path": "data/observations/raw/2026-12-27/195259629786_20261227_1500/portosrio-ilha_fiscal-2026-12-27.json",
+          "source_response_sha256": "c5c8c09b2567bc245490643c12f9909004bb298ba4e3f3bfb67342b78515074a",
+          "archived_records_sha256": "a4988a1f8f1edc872830b0c83d04e0e7f14ad5a747c960ac3090bd4a615b8fd2"
+        }
+      ],
+      "intervals_utc": null,
+      "missing_five_minute_slots": {
+        "precip_mm": [],
+        "gust_kt": []
+      },
+      "errors": [],
+      "reused_from": "data/observations/reports/2026-12-27/195259629786_20261227_1500.json"
+    }
+  },
+  "errors": [
+    {
+      "provider": "INMET WIS2",
+      "error": "URLError"
+    }
+  ]
+}
